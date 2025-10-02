@@ -1,6 +1,5 @@
 # Options Arbitrage Trading System
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 A comprehensive Python-based framework for detecting and executing options arbitrage opportunities using Black-Scholes pricing models and delta-neutral hedging strategies.
 
